@@ -1,0 +1,16 @@
+/*Enter a number: 5
+  5! = 120*/
+#include <stdio.h>
+
+int main() {
+    int num, count, fact = 1;
+
+    printf("Enter a number: ");
+    scanf("%d",&num);
+
+    for(count = 1; count <= num; count++){
+        fact = fact * count;
+    }
+       printf("%d! =  %d", num, fact);
+    return 0;
+}

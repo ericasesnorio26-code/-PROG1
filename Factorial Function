@@ -1,16 +1,27 @@
-/*Enter a number: 5
-  5! = 120*/
 #include <stdio.h>
 
+int factorial(int n); 
+
 int main() {
-    int num, count, fact = 1;
+    int num, fact;
 
     printf("Enter a number: ");
-    scanf("%d",&num);
+    scanf("%d", &num);
 
-    for(count = 1; count <= num; count++){
+    fact = factorial(num);
+
+    printf("%d! = %d", num, fact);
+
+    return 0;
+}
+
+
+int factorial(int n) {
+    int count, fact = 1;
+
+    for (count = 1; count <= n; count++) {
         fact = fact * count;
     }
-       printf("%d! =  %d", num, fact);
-    return 0;
+
+    return fact;
 }
